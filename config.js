@@ -13,7 +13,7 @@ const CONFIG = {
 	imageFile: "background2.png",
 
 	pledgeFont: "ClientFont",
-	pledgeFontSize: 20,
+	pledgeFontSize: 16,
 	pledgeFontWeight: "400",
 	pledgeColour: "#FFFFFF",
 	
